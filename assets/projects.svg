@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420" role="img" aria-label="Featured GitHub Repositories">
+  <defs>
+    <linearGradient id="pj-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131317"/>
+      <stop offset="50%" stop-color="#0E0E10"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+
+    <linearGradient id="pj-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17171B"/>
+      <stop offset="55%" stop-color="#101013"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+
+    <linearGradient id="pj-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5E3BD"/>
+      <stop offset="48%" stop-color="#C8A96B"/>
+      <stop offset="100%" stop-color="#F1D9A8"/>
+    </linearGradient>
+
+    <linearGradient id="pj-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A96B" stop-opacity="0.06"/>
+      <stop offset="22%" stop-color="#F1D9A8" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.46"/>
+      <stop offset="78%" stop-color="#C8A96B" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#C8A96B" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="pj-card-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A96B" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#F1D9A8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C8A96B" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="pj-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1D9A8" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#3F3422" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#C8A96B" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <linearGradient id="pj-card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8A96B" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#2B2418" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#C8A96B" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <pattern id="pj-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#C8A96B" stroke-opacity="0.038" stroke-width="0.7"/>
+    </pattern>
+
+    <filter id="pj-shadow" x="-8%" y="-8%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+
+    <filter id="pj-card-shadow" x="-8%" y="-10%" width="118%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4.5" flood-color="#000000" flood-opacity="0.8"/>
+    </filter>
+
+    <clipPath id="pj-clip">
+      <polygon points="26,10 1074,10 1088,24 1088,394 1074,408 26,408 12,394 12,24"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1100" height="420" fill="#09090B"/>
+
+  <!-- Outer Bevel Drop Shadow -->
+  <polygon points="31,19 1079,19 1093,33 1093,403 1079,417 31,417 17,403 17,33" fill="#030304" opacity="0.9"/>
+  <polygon points="28,15 1076,15 1090,29 1090,399 1076,413 28,413 14,399 14,29" fill="#1C170F" opacity="0.65"/>
+
+  <!-- Outer Slab -->
+  <g filter="url(#pj-shadow)">
+    <polygon points="26,10 1074,10 1088,24 1088,394 1074,408 26,408 12,394 12,24" fill="url(#pj-bg)" stroke="url(#pj-border)" stroke-width="1.3"/>
+  </g>
+
+  <g clip-path="url(#pj-clip)">
+    <rect x="12" y="10" width="1076" height="398" fill="url(#pj-grid)"/>
+    <polygon points="32,17 1068,17 1081,30 1081,388 1068,401 32,401 19,388 19,30" fill="none" stroke="#C8A96B" stroke-opacity="0.11" stroke-width="0.8"/>
+  </g>
+
+  <!-- Outer Top Rim Light -->
+  <line x1="34" y1="10.5" x2="1066" y2="10.5" stroke="url(#pj-rim)" stroke-width="1.3"/>
+
+  <!-- Outer Corner Brackets -->
+  <g fill="none" stroke="url(#pj-gold)" stroke-width="1.9" stroke-linecap="square">
+    <path d="M 12,50 L 12,24 L 26,10 L 54,10"/>
+    <path d="M 1046,10 L 1074,10 L 1088,24 L 1088,50"/>
+    <path d="M 12,368 L 12,394 L 26,408 L 54,408"/>
+    <path d="M 1046,408 L 1074,408 L 1088,394 L 1088,368"/>
+  </g>
+
+  <!-- Section Header -->
+  <g>
+    <polygon points="38,38 43,33 48,38 43,43" fill="#F1D9A8"/>
+    <text x="58" y="42.5" fill="url(#pj-gold)" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2.2">02 // FEATURED REPOSITORIES</text>
+    <text x="1062" y="42" text-anchor="end" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.4">2 × 3 ARCHITECTURAL INDEX</text>
+    <line x1="38" y1="56" x2="1062" y2="56" stroke="#C8A96B" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="38" y="55" width="120" height="2" fill="url(#pj-gold)"/>
+  </g>
+
+  <!-- ==================== ROW 1 ==================== -->
+
+  <!-- Card 1: Industry-OS-Og -->
+  <g transform="translate(38, 76)" filter="url(#pj-card-shadow)">
+    <polygon points="14,4 328,4 328,138 314,152 4,152 4,14" fill="#040405" opacity="0.85"/>
+    <polygon points="12,0 326,0 326,134 312,148 0,148 0,12" fill="url(#pj-card)" stroke="url(#pj-card-border)" stroke-width="1.2"/>
+    <line x1="16" y1="0.8" x2="318" y2="0.8" stroke="url(#pj-card-rim)" stroke-width="1.1"/>
+    <path d="M 0,28 L 0,12 L 12,0 L 28,0" fill="none" stroke="url(#pj-gold)" stroke-width="1.6"/>
+    <path d="M 296,148 L 312,148 L 326,134 L 326,118" fill="none" stroke="url(#pj-gold)" stroke-width="1.3" opacity="0.65"/>
+
+    <text x="20" y="27" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">MODULE // 01</text>
+    <rect x="276" y="15" width="32" height="16" rx="1.5" fill="#181510" stroke="#C8A96B" stroke-opacity="0.3" stroke-width="0.8"/>
+    <text x="292" y="26.5" text-anchor="middle" fill="#C8A96B" font-family="'Cascadia Code', Consolas, monospace" font-size="9" letter-spacing="1">UI</text>
+
+    <text x="20" y="61" fill="#F8E8C8" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="0.4">Industry-OS-Og</text>
+    <text x="20" y="86" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">Systems UI</text>
+
+    <line x1="20" y1="106" x2="306" y2="106" stroke="#C8A96B" stroke-opacity="0.18" stroke-width="0.8"/>
+    <circle cx="26" cy="127" r="4" fill="#E39B62"/>
+    <text x="38" y="131" fill="#D4D4D8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">HTML</text>
+    <text x="306" y="131" text-anchor="end" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PUBLIC</text>
+  </g>
+
+  <!-- Card 2: CINEVERSE -->
+  <g transform="translate(387, 76)" filter="url(#pj-card-shadow)">
+    <polygon points="14,4 328,4 328,138 314,152 4,152 4,14" fill="#040405" opacity="0.85"/>
+    <polygon points="12,0 326,0 326,134 312,148 0,148 0,12" fill="url(#pj-card)" stroke="url(#pj-card-border)" stroke-width="1.2"/>
+    <line x1="16" y1="0.8" x2="318" y2="0.8" stroke="url(#pj-card-rim)" stroke-width="1.1"/>
+    <path d="M 0,28 L 0,12 L 12,0 L 28,0" fill="none" stroke="url(#pj-gold)" stroke-width="1.6"/>
+    <path d="M 296,148 L 312,148 L 326,134 L 326,118" fill="none" stroke="url(#pj-gold)" stroke-width="1.3" opacity="0.65"/>
+
+    <text x="20" y="27" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">MODULE // 02</text>
+    <rect x="268" y="15" width="40" height="16" rx="1.5" fill="#181510" stroke="#C8A96B" stroke-opacity="0.3" stroke-width="0.8"/>
+    <text x="288" y="26.5" text-anchor="middle" fill="#C8A96B" font-family="'Cascadia Code', Consolas, monospace" font-size="9" letter-spacing="0.8">API</text>
+
+    <text x="20" y="61" fill="#F8E8C8" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="0.8">CINEVERSE</text>
+    <text x="20" y="86" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">TMDB movie discovery app</text>
+
+    <line x1="20" y1="106" x2="306" y2="106" stroke="#C8A96B" stroke-opacity="0.18" stroke-width="0.8"/>
+    <circle cx="26" cy="127" r="4" fill="#F1D9A8"/>
+    <text x="38" y="131" fill="#D4D4D8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">JavaScript</text>
+    <text x="306" y="131" text-anchor="end" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PUBLIC</text>
+  </g>
+
+  <!-- Card 3: SmartAlloc -->
+  <g transform="translate(736, 76)" filter="url(#pj-card-shadow)">
+    <polygon points="14,4 328,4 328,138 314,152 4,152 4,14" fill="#040405" opacity="0.85"/>
+    <polygon points="12,0 326,0 326,134 312,148 0,148 0,12" fill="url(#pj-card)" stroke="url(#pj-card-border)" stroke-width="1.2"/>
+    <line x1="16" y1="0.8" x2="318" y2="0.8" stroke="url(#pj-card-rim)" stroke-width="1.1"/>
+    <path d="M 0,28 L 0,12 L 12,0 L 28,0" fill="none" stroke="url(#pj-gold)" stroke-width="1.6"/>
+    <path d="M 296,148 L 312,148 L 326,134 L 326,118" fill="none" stroke="url(#pj-gold)" stroke-width="1.3" opacity="0.65"/>
+
+    <text x="20" y="27" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">MODULE // 03</text>
+    <rect x="262" y="15" width="46" height="16" rx="1.5" fill="#181510" stroke="#C8A96B" stroke-opacity="0.3" stroke-width="0.8"/>
+    <text x="285" y="26.5" text-anchor="middle" fill="#C8A96B" font-family="'Cascadia Code', Consolas, monospace" font-size="9" letter-spacing="0.8">APP</text>
+
+    <text x="20" y="61" fill="#F8E8C8" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="0.5">SmartAlloc</text>
+    <text x="20" y="86" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">Space allocation &amp; booking platform</text>
+
+    <line x1="20" y1="106" x2="306" y2="106" stroke="#C8A96B" stroke-opacity="0.18" stroke-width="0.8"/>
+    <circle cx="26" cy="127" r="4" fill="#E39B62"/>
+    <text x="38" y="131" fill="#D4D4D8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">HTML</text>
+    <text x="306" y="131" text-anchor="end" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PUBLIC</text>
+  </g>
+
+  <!-- ==================== ROW 2 ==================== -->
+
+  <!-- Card 4: GITHUB-FINDER- -->
+  <g transform="translate(38, 244)" filter="url(#pj-card-shadow)">
+    <polygon points="14,4 328,4 328,138 314,152 4,152 4,14" fill="#040405" opacity="0.85"/>
+    <polygon points="12,0 326,0 326,134 312,148 0,148 0,12" fill="url(#pj-card)" stroke="url(#pj-card-border)" stroke-width="1.2"/>
+    <line x1="16" y1="0.8" x2="318" y2="0.8" stroke="url(#pj-card-rim)" stroke-width="1.1"/>
+    <path d="M 0,28 L 0,12 L 12,0 L 28,0" fill="none" stroke="url(#pj-gold)" stroke-width="1.6"/>
+    <path d="M 296,148 L 312,148 L 326,134 L 326,118" fill="none" stroke="url(#pj-gold)" stroke-width="1.3" opacity="0.65"/>
+
+    <text x="20" y="27" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">MODULE // 04</text>
+    <rect x="268" y="15" width="40" height="16" rx="1.5" fill="#181510" stroke="#C8A96B" stroke-opacity="0.3" stroke-width="0.8"/>
+    <text x="288" y="26.5" text-anchor="middle" fill="#C8A96B" font-family="'Cascadia Code', Consolas, monospace" font-size="9" letter-spacing="0.8">CLI</text>
+
+    <text x="20" y="61" fill="#F8E8C8" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="0.6">GITHUB-FINDER-</text>
+    <text x="20" y="86" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">GitHub profile &amp; repo explorer</text>
+
+    <line x1="20" y1="106" x2="306" y2="106" stroke="#C8A96B" stroke-opacity="0.18" stroke-width="0.8"/>
+    <circle cx="26" cy="127" r="4" fill="#F1D9A8"/>
+    <text x="38" y="131" fill="#D4D4D8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">JavaScript</text>
+    <text x="306" y="131" text-anchor="end" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PUBLIC</text>
+  </g>
+
+  <!-- Card 5: ThinkBoard -->
+  <g transform="translate(387, 244)" filter="url(#pj-card-shadow)">
+    <polygon points="14,4 328,4 328,138 314,152 4,152 4,14" fill="#040405" opacity="0.85"/>
+    <polygon points="12,0 326,0 326,134 312,148 0,148 0,12" fill="url(#pj-card)" stroke="url(#pj-card-border)" stroke-width="1.2"/>
+    <line x1="16" y1="0.8" x2="318" y2="0.8" stroke="url(#pj-card-rim)" stroke-width="1.1"/>
+    <path d="M 0,28 L 0,12 L 12,0 L 28,0" fill="none" stroke="url(#pj-gold)" stroke-width="1.6"/>
+    <path d="M 296,148 L 312,148 L 326,134 L 326,118" fill="none" stroke="url(#pj-gold)" stroke-width="1.3" opacity="0.65"/>
+
+    <text x="20" y="27" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">MODULE // 05</text>
+    <rect x="260" y="15" width="48" height="16" rx="1.5" fill="#181510" stroke="#C8A96B" stroke-opacity="0.3" stroke-width="0.8"/>
+    <text x="284" y="26.5" text-anchor="middle" fill="#C8A96B" font-family="'Cascadia Code', Consolas, monospace" font-size="9" letter-spacing="0.8">MERN</text>
+
+    <text x="20" y="61" fill="#F8E8C8" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="0.5">ThinkBoard</text>
+    <text x="20" y="86" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">MERN stack learning project</text>
+
+    <line x1="20" y1="106" x2="306" y2="106" stroke="#C8A96B" stroke-opacity="0.18" stroke-width="0.8"/>
+    <circle cx="26" cy="127" r="4" fill="#F1D9A8"/>
+    <text x="38" y="131" fill="#D4D4D8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">JavaScript</text>
+    <text x="306" y="131" text-anchor="end" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PUBLIC</text>
+  </g>
+
+  <!-- Card 6: EXPENSIFY -->
+  <g transform="translate(736, 244)" filter="url(#pj-card-shadow)">
+    <polygon points="14,4 328,4 328,138 314,152 4,152 4,14" fill="#040405" opacity="0.85"/>
+    <polygon points="12,0 326,0 326,134 312,148 0,148 0,12" fill="url(#pj-card)" stroke="url(#pj-card-border)" stroke-width="1.2"/>
+    <line x1="16" y1="0.8" x2="318" y2="0.8" stroke="url(#pj-card-rim)" stroke-width="1.1"/>
+    <path d="M 0,28 L 0,12 L 12,0 L 28,0" fill="none" stroke="url(#pj-gold)" stroke-width="1.6"/>
+    <path d="M 296,148 L 312,148 L 326,134 L 326,118" fill="none" stroke="url(#pj-gold)" stroke-width="1.3" opacity="0.65"/>
+
+    <text x="20" y="27" fill="#8C7B5B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">MODULE // 06</text>
+    <rect x="242" y="15" width="66" height="16" rx="1.5" fill="#231C11" stroke="#C8A96B" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="275" y="26.5" text-anchor="middle" fill="#F1D9A8" font-family="'Cascadia Code', Consolas, monospace" font-size="9" letter-spacing="0.6">2 FORKS</text>
+
+    <text x="20" y="61" fill="#F8E8C8" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="0.8">EXPENSIFY</text>
+    <text x="20" y="86" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5">Expense tracker</text>
+
+    <line x1="20" y1="106" x2="306" y2="106" stroke="#C8A96B" stroke-opacity="0.18" stroke-width="0.8"/>
+    <circle cx="26" cy="127" r="4" fill="#93C5FD"/>
+    <text x="38" y="131" fill="#D4D4D8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">TypeScript</text>
+    <text x="306" y="131" text-anchor="end" fill="#C8A96B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">2 FORKS</text>
+  </g>
+</svg>
