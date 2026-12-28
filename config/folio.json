@@ -1,0 +1,93 @@
+{
+  "palette": {
+    "bg": "#0B0B0D",
+    "panel": "#111114",
+    "gold": "#DFC48D",
+    "gold_dim": "#9E8A63",
+    "ink": "#EDE6D6"
+  },
+  "layout": {
+    "columns": 3,
+    "card_gap": 18,
+    "corner_radius": 2,
+    "show_forks": true,
+    "anim_stagger_ms": 140,
+    "accent_mode": "gold-pulse"
+  },
+  "identity": {
+    "name": "DHRUV GUPTA",
+    "handle": "Dhruv-Gupta2511",
+    "email": "guptadhruv18040@gmail.com",
+    "program": "B.Tech CSE · Manipal University Jaipur (2025–2029)"
+  },
+  "arsenal": [
+    { "name": "Java 17", "level": 90 },
+    { "name": "Spring Boot", "level": 84 },
+    { "name": "SQL", "level": 85 },
+    { "name": "C", "level": 76 },
+    { "name": "TypeScript", "level": 82 },
+    { "name": "React", "level": 86 },
+    { "name": "Vite", "level": 79 },
+    { "name": "AWS", "level": 68 },
+    { "name": "Render", "level": 75 },
+    { "name": "Vercel", "level": 78 }
+  ],
+  "seed_repos": [
+    "Industry-OS-Og",
+    "AgriPulse",
+    "CINEVERSE",
+    "ThinkBoard",
+    "EXPENSIFY",
+    "SIH-Gucci",
+    "SmartAlloc",
+    "eve-chat-template",
+    "GITHUB-FINDER-"
+  ],
+  "repo_meta": {
+    "Industry-OS-Og": {
+      "language": "HTML",
+      "description": "Systems UI",
+      "forks": 0
+    },
+    "AgriPulse": {
+      "language": "Java 17",
+      "description": "Spring Boot & React",
+      "forks": 0
+    },
+    "CINEVERSE": {
+      "language": "JavaScript",
+      "description": "TMDB movie discovery app",
+      "forks": 0
+    },
+    "ThinkBoard": {
+      "language": "JavaScript",
+      "description": "MERN stack learning project",
+      "forks": 0
+    },
+    "EXPENSIFY": {
+      "language": "TypeScript",
+      "description": "Expense tracker",
+      "forks": 2
+    },
+    "SIH-Gucci": {
+      "language": "JavaScript",
+      "description": "Hackathon project",
+      "forks": 4
+    },
+    "SmartAlloc": {
+      "language": "HTML",
+      "description": "Space allocation & booking",
+      "forks": 0
+    },
+    "eve-chat-template": {
+      "language": "TypeScript",
+      "description": "Chat template",
+      "forks": 0
+    },
+    "GITHUB-FINDER-": {
+      "language": "JavaScript",
+      "description": "GitHub profile & repo explorer",
+      "forks": 0
+    }
+  }
+}
