@@ -44,6 +44,77 @@ def load_config() -> dict:
         return json.load(f)
 
 
+def get_depth(cfg: dict) -> dict:
+    d = cfg.get("depth", {})
+    return {
+        "iso_grid_opacity": float(d.get("iso_grid_opacity", 0.06)),
+        "stack_layers": max(0, int(d.get("stack_layers", 3))),
+        "sheen_duration_s": max(1.0, float(d.get("sheen_duration_s", 7))),
+        "ticks_opacity": float(d.get("ticks_opacity", 0.35)),
+        "parallax_drift_s": max(2.0, float(d.get("parallax_drift_s", 14))),
+    }
+
+
+def depth_defs(prefix: str, gold: str, ink: str, bg: str, height: int, radius: int, clip_geom: str, depth: dict) -> str:
+    return f'''    <pattern id="isoGrid" width="56" height="32.33" patternUnits="userSpaceOnUse">
+      <path d="M 0 16.165 L 28 0 L 56 16.165 L 28 32.33 Z" fill="none" stroke="{gold}" stroke-width="0.6" stroke-opacity="{depth['iso_grid_opacity']:.3f}"/>
+      <line x1="28" y1="0" x2="28" y2="32.33" stroke="{gold}" stroke-width="0.4" stroke-opacity="{depth['iso_grid_opacity'] * 0.65:.3f}"/>
+    </pattern>
+    <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{gold}" stop-opacity="0"/>
+      <stop offset="40%" stop-color="{gold}" stop-opacity="0.045"/>
+      <stop offset="50%" stop-color="{ink}" stop-opacity="0.095"/>
+      <stop offset="60%" stop-color="{gold}" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="{gold}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="{prefix}-depth-clip">
+      {clip_geom}
+    </clipPath>'''
+
+
+def stacked_under_pages(gold: str, height: int, radius: int, depth: dict, chamfer: bool = False) -> str:
+    n = depth["stack_layers"]
+    if n <= 0:
+        return ""
+    lines: list[str] = []
+    for i in range(n, 0, -1):
+        off = i * 3
+        op = 0.18 - ((i - 1) / max(1, n - 1)) * 0.10 if n > 1 else 0.14
+        if chamfer:
+            pts = f"{12 + off},{12 + off} {1032 + off},{12 + off} {1088 + off},{68 + off} {1088 + off},{height - 12 + off} {12 + off},{height - 12 + off}"
+            lines.append(f'  <polygon points="{pts}" fill="none" stroke="{gold}" stroke-opacity="{op:.2f}" stroke-width="0.9"/>')
+        else:
+            lines.append(
+                f'  <rect x="{12 + off}" y="{12 + off}" width="1076" height="{height - 24}" rx="{radius}" fill="none" stroke="{gold}" stroke-opacity="{op:.2f}" stroke-width="0.9"/>'
+            )
+    return "\n".join(lines)
+
+
+def depth_overlay(prefix: str, height: int, depth: dict) -> str:
+    return f'''  <g clip-path="url(#{prefix}-depth-clip)">
+    <g>
+      <rect x="-56" y="-33" width="1212" height="{height + 66}" fill="url(#isoGrid)"/>
+      <animateTransform attributeName="transform" type="translate" values="-28,-16;0,0;-28,-16" dur="{depth['parallax_drift_s']:g}s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <polygon points="0,0 240,0 130,{height} -110,{height}" fill="url(#goldSheen)">
+        <animateTransform attributeName="transform" type="translate" values="-360,0;1420,0" dur="{depth['sheen_duration_s']:g}s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+  </g>'''
+
+
+def registration_ticks(gold: str, height: int, depth: dict) -> str:
+    op = depth["ticks_opacity"]
+    y2 = height - 6
+    return f'''  <g stroke="{gold}" stroke-opacity="{op:.2f}" stroke-width="0.85" fill="none">
+    <path d="M 2,6 L 10,6 M 6,2 L 6,10"/>
+    <path d="M 1090,6 L 1098,6 M 1094,2 L 1094,10"/>
+    <path d="M 2,{y2} L 10,{y2} M 6,{y2 - 4} L 6,{y2 + 4}"/>
+    <path d="M 1090,{y2} L 1098,{y2} M 1094,{y2 - 4} L 1094,{y2 + 4}"/>
+  </g>'''
+
+
 def seed_repo_objects(cfg: dict) -> list[dict]:
     meta_map = cfg.get("repo_meta", {})
     repos: list[dict] = []
@@ -115,6 +186,7 @@ def fetch_github_repos(cfg: dict) -> tuple[list[dict], str]:
 
 def render_page_01_identity(cfg: dict) -> str:
     p = cfg["palette"]
+    depth = get_depth(cfg)
     idn = cfg["identity"]
     bg, panel, gold, gold_dim, ink = p["bg"], p["panel"], p["gold"], p["gold_dim"], p["ink"]
     r = int(cfg["layout"].get("corner_radius", 2))
@@ -122,8 +194,10 @@ def render_page_01_identity(cfg: dict) -> str:
     handle = esc(idn["handle"])
     email = esc(idn["email"])
     program = esc(idn["program"])
+    height = 320
+    clip_geom = '<polygon points="12,12 1032,12 1088,68 1088,308 12,308"/>'
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320" role="img" aria-label="{name} — Identity">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 {height}" width="1100" height="{height}" role="img" aria-label="{name} — Identity">
   <defs>
     <linearGradient id="p1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{panel}"/>
@@ -161,11 +235,15 @@ def render_page_01_identity(cfg: dict) -> str:
     <clipPath id="p1-fold-clip">
       <polygon points="1032,12 1088,68 1088,12"/>
     </clipPath>
+{depth_defs("p1", gold, ink, bg, height, r, clip_geom, depth)}
   </defs>
 
-  <rect width="1100" height="320" fill="{bg}"/>
+  <rect width="1100" height="{height}" fill="{bg}"/>
+
+{stacked_under_pages(gold, height, r, depth, chamfer=True)}
 
   <polygon points="12,12 1032,12 1088,68 1088,308 12,308" fill="url(#p1-bg)" stroke="{gold}" stroke-opacity="0.28" stroke-width="1"/>
+{depth_overlay("p1", height, depth)}
   <rect x="24" y="24" width="1052" height="272" rx="{r}" fill="none" stroke="{gold}" stroke-opacity="0.08" stroke-width="0.8"/>
   <line x1="12" y1="12.5" x2="1032" y2="12.5" stroke="url(#p1-rim)" stroke-width="1.2"/>
 
@@ -186,6 +264,7 @@ def render_page_01_identity(cfg: dict) -> str:
     <path d="M 12,282 L 12,308 L 38,308"/>
     <path d="M 1062,308 L 1088,308 L 1088,282"/>
   </g>
+{registration_ticks(gold, height, depth)}
 
   <text x="58" y="54" fill="{gold_dim}" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="2.4">FOLIO 01 / 04  —  IDENTITY</text>
   <line x1="58" y1="68" x2="660" y2="68" stroke="{gold}" stroke-opacity="0.18" stroke-width="0.9"/>
@@ -250,6 +329,7 @@ def render_page_01_identity(cfg: dict) -> str:
 
 def render_page_02_arsenal(cfg: dict) -> str:
     p = cfg["palette"]
+    depth = get_depth(cfg)
     bg, panel, gold, gold_dim, ink = p["bg"], p["panel"], p["gold"], p["gold_dim"], p["ink"]
     r = int(cfg["layout"].get("corner_radius", 2))
     stagger = int(cfg["layout"].get("anim_stagger_ms", 140)) / 1000.0
@@ -258,6 +338,10 @@ def render_page_02_arsenal(cfg: dict) -> str:
     row_step = 32
     height = 128 + rows * row_step
     track_w = 292
+    frame_h = height - 24
+    inner_h = height - 48
+    div_bottom = height - 44
+    clip_geom = f'<rect x="12" y="12" width="1076" height="{frame_h}" rx="{r}"/>'
 
     bars_svg: list[str] = []
     for idx, item in enumerate(items):
@@ -282,10 +366,6 @@ def render_page_02_arsenal(cfg: dict) -> str:
     </g>'''
         )
 
-    inner_h = height - 48
-    frame_h = height - 24
-    div_bottom = height - 44
-
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 {height}" width="1100" height="{height}" role="img" aria-label="Technical Arsenal">
   <defs>
     <linearGradient id="p2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -305,10 +385,15 @@ def render_page_02_arsenal(cfg: dict) -> str:
       <stop offset="75%" stop-color="{gold}" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="{gold}" stop-opacity="0"/>
     </linearGradient>
+{depth_defs("p2", gold, ink, bg, height, r, clip_geom, depth)}
   </defs>
 
   <rect width="1100" height="{height}" fill="{bg}"/>
+
+{stacked_under_pages(gold, height, r, depth)}
+
   <rect x="12" y="12" width="1076" height="{frame_h}" rx="{r}" fill="url(#p2-bg)" stroke="{gold}" stroke-opacity="0.28" stroke-width="1"/>
+{depth_overlay("p2", height, depth)}
   <rect x="24" y="24" width="1052" height="{inner_h}" rx="{r}" fill="none" stroke="{gold}" stroke-opacity="0.08" stroke-width="0.8"/>
   <line x1="12" y1="12.5" x2="1088" y2="12.5" stroke="url(#p2-rim)" stroke-width="1.2"/>
 
@@ -318,6 +403,7 @@ def render_page_02_arsenal(cfg: dict) -> str:
     <path d="M 12,{height - 36} L 12,{height - 12} L 36,{height - 12}"/>
     <path d="M 1064,{height - 12} L 1088,{height - 12} L 1088,{height - 36}"/>
   </g>
+{registration_ticks(gold, height, depth)}
 
   <text x="58" y="54" fill="{gold_dim}" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="2.4">FOLIO 02 / 04  —  TECHNICAL ARSENAL</text>
   <text x="1042" y="54" text-anchor="end" fill="{gold_dim}" opacity="0.8" font-family="{FONT_MONO}" font-size="10" letter-spacing="1.6">{len(items)} CORE TECHNOLOGIES</text>
@@ -334,6 +420,7 @@ def render_page_02_arsenal(cfg: dict) -> str:
 
 def render_page_03_projects(cfg: dict, repos: list[dict]) -> str:
     p = cfg["palette"]
+    depth = get_depth(cfg)
     lay = cfg["layout"]
     bg, panel, gold, gold_dim, ink = p["bg"], p["panel"], p["gold"], p["gold_dim"], p["ink"]
     columns = max(1, int(lay.get("columns", 3)))
@@ -353,6 +440,7 @@ def render_page_03_projects(cfg: dict, repos: list[dict]) -> str:
     height = int(top_y + rows * card_h + (rows - 1) * gap + bottom_pad)
     frame_h = height - 24
     inner_h = height - 48
+    clip_geom = f'<rect x="12" y="12" width="1076" height="{frame_h}" rx="{radius}"/>'
 
     cards_svg: list[str] = []
     for idx, repo in enumerate(repos):
@@ -396,7 +484,7 @@ def render_page_03_projects(cfg: dict, repos: list[dict]) -> str:
 
         cards_svg.append(
             f'''  <g transform="translate({x:.1f}, {y:.1f})">
-    <rect width="{card_w:.1f}" height="{card_h}" rx="{radius}" fill="url(#p3-card)" stroke="{gold}" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="{card_w:.1f}" height="{card_h}" rx="{radius}" fill="url(#p3-card)" stroke="{gold}" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="{gold}" stroke-width="1.6"/>
 {dot_markup}
     <text x="20" y="25" fill="{gold_dim}" font-family="{FONT_MONO}" font-size="9.5" letter-spacing="1.5">{idx + 1:02d}</text>
@@ -423,10 +511,15 @@ def render_page_03_projects(cfg: dict, repos: list[dict]) -> str:
       <stop offset="75%" stop-color="{gold}" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="{gold}" stop-opacity="0"/>
     </linearGradient>
+{depth_defs("p3", gold, ink, bg, height, radius, clip_geom, depth)}
   </defs>
 
   <rect width="1100" height="{height}" fill="{bg}"/>
+
+{stacked_under_pages(gold, height, radius, depth)}
+
   <rect x="12" y="12" width="1076" height="{frame_h}" rx="{radius}" fill="url(#p3-bg)" stroke="{gold}" stroke-opacity="0.28" stroke-width="1"/>
+{depth_overlay("p3", height, depth)}
   <rect x="24" y="24" width="1052" height="{inner_h}" rx="{radius}" fill="none" stroke="{gold}" stroke-opacity="0.08" stroke-width="0.8"/>
   <line x1="12" y1="12.5" x2="1088" y2="12.5" stroke="url(#p3-rim)" stroke-width="1.2"/>
 
@@ -436,6 +529,7 @@ def render_page_03_projects(cfg: dict, repos: list[dict]) -> str:
     <path d="M 12,{height - 36} L 12,{height - 12} L 36,{height - 12}"/>
     <path d="M 1064,{height - 12} L 1088,{height - 12} L 1088,{height - 36}"/>
   </g>
+{registration_ticks(gold, height, depth)}
 
   <text x="58" y="54" fill="{gold_dim}" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="2.4">FOLIO 03 / 04  —  PROJECTS</text>
   <text x="1042" y="54" text-anchor="end" fill="{gold_dim}" opacity="0.85" font-family="{FONT_MONO}" font-size="10" letter-spacing="1.6">{columns} × {rows} INDEX  ·  {len(repos)} REPOS</text>
@@ -448,6 +542,7 @@ def render_page_03_projects(cfg: dict, repos: list[dict]) -> str:
 
 def render_page_04_archive(cfg: dict, repos: list[dict]) -> str:
     p = cfg["palette"]
+    depth = get_depth(cfg)
     idn = cfg["identity"]
     bg, panel, gold, gold_dim, ink = p["bg"], p["panel"], p["gold"], p["gold_dim"], p["ink"]
     radius = int(cfg["layout"].get("corner_radius", 2))
@@ -462,6 +557,7 @@ def render_page_04_archive(cfg: dict, repos: list[dict]) -> str:
     height = prompt_text_y + 28
     frame_h = height - 24
     inner_h = height - 48
+    clip_geom = f'<rect x="12" y="12" width="1076" height="{frame_h}" rx="{radius}"/>'
 
     rows_svg: list[str] = []
     for idx, repo in enumerate(repos):
@@ -498,10 +594,15 @@ def render_page_04_archive(cfg: dict, repos: list[dict]) -> str:
       <stop offset="75%" stop-color="{gold}" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="{gold}" stop-opacity="0"/>
     </linearGradient>
+{depth_defs("p4", gold, ink, bg, height, radius, clip_geom, depth)}
   </defs>
 
   <rect width="1100" height="{height}" fill="{bg}"/>
+
+{stacked_under_pages(gold, height, radius, depth)}
+
   <rect x="12" y="12" width="1076" height="{frame_h}" rx="{radius}" fill="url(#p4-bg)" stroke="{gold}" stroke-opacity="0.28" stroke-width="1"/>
+{depth_overlay("p4", height, depth)}
   <rect x="24" y="24" width="1052" height="{inner_h}" rx="{radius}" fill="none" stroke="{gold}" stroke-opacity="0.08" stroke-width="0.8"/>
   <line x1="12" y1="12.5" x2="1088" y2="12.5" stroke="url(#p4-rim)" stroke-width="1.2"/>
 
@@ -511,6 +612,7 @@ def render_page_04_archive(cfg: dict, repos: list[dict]) -> str:
     <path d="M 12,{height - 36} L 12,{height - 12} L 36,{height - 12}"/>
     <path d="M 1064,{height - 12} L 1088,{height - 12} L 1088,{height - 36}"/>
   </g>
+{registration_ticks(gold, height, depth)}
 
   <text x="58" y="54" fill="{gold_dim}" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="2.4">FOLIO 04 / 04  —  ARCHIVE</text>
   <text x="1042" y="54" text-anchor="end" fill="{gold_dim}" opacity="0.85" font-family="{FONT_MONO}" font-size="10" letter-spacing="1.6">{len(repos)} PUBLIC REPOSITORIES</text>
@@ -581,7 +683,7 @@ def update_readme(cfg: dict) -> None:
             flags=re.DOTALL,
         )
         if pattern.search(current):
-            updated = pattern.sub(folio_block, current, count=1)
+            updated = pattern.sub(lambda _: folio_block, current, count=1)
         else:
             updated = folio_block + manual_note
     else:
@@ -609,7 +711,6 @@ def main() -> int:
         ET.fromstring(content)
         path.write_text(content, encoding="utf-8")
 
-    # Backwards-compatible copy of page-03-projects.svg
     shutil.copyfile(ASSETS_DIR / "page-03-projects.svg", ASSETS_DIR / "folio-projects.svg")
     update_readme(cfg)
 

@@ -42,12 +42,42 @@
     <clipPath id="p1-fold-clip">
       <polygon points="1032,12 1088,68 1088,12"/>
     </clipPath>
+    <pattern id="isoGrid" width="56" height="32.33" patternUnits="userSpaceOnUse">
+      <path d="M 0 16.165 L 28 0 L 56 16.165 L 28 32.33 Z" fill="none" stroke="#DFC48D" stroke-width="0.6" stroke-opacity="0.06"/>
+      <line x1="28" y1="0" x2="28" y2="32.33" stroke="#DFC48D" stroke-width="0.4" stroke-opacity="0.039"/>
+    </pattern>
+    <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DFC48D" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#DFC48D" stop-opacity="0.045"/>
+      <stop offset="50%" stop-color="#EDE6D6" stop-opacity="0.095"/>
+      <stop offset="60%" stop-color="#DFC48D" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#DFC48D" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="p1-depth-clip">
+      <polygon points="12,12 1032,12 1088,68 1088,308 12,308"/>
+    </clipPath>
   </defs>
 
   <rect width="1100" height="320" fill="#0B0B0D"/>
 
+  <!-- Stacked Under-Page Borders -->
+  <polygon points="21,21 1041,21 1097,77 1097,317 21,317" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.9"/>
+  <polygon points="18,18 1038,18 1094,74 1094,314 18,314" fill="none" stroke="#DFC48D" stroke-opacity="0.13" stroke-width="0.9"/>
+  <polygon points="15,15 1035,15 1091,71 1091,311 15,311" fill="none" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
+
   <!-- Page Frame -->
   <polygon points="12,12 1032,12 1088,68 1088,308 12,308" fill="url(#p1-bg)" stroke="#DFC48D" stroke-opacity="0.28" stroke-width="1"/>
+  <g clip-path="url(#p1-depth-clip)">
+    <g>
+      <rect x="-56" y="-33" width="1212" height="386" fill="url(#isoGrid)"/>
+      <animateTransform attributeName="transform" type="translate" values="-28,-16;0,0;-28,-16" dur="14s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <polygon points="0,0 240,0 130,320 -110,320" fill="url(#goldSheen)">
+        <animateTransform attributeName="transform" type="translate" values="-360,0;1420,0" dur="7s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+  </g>
   <rect x="24" y="24" width="1052" height="272" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.8"/>
 
   <!-- Top Specular Rim -->
@@ -73,6 +103,12 @@
     <path d="M 12,38 L 12,12 L 38,12"/>
     <path d="M 12,282 L 12,308 L 38,308"/>
     <path d="M 1062,308 L 1088,308 L 1088,282"/>
+  </g>
+  <g stroke="#DFC48D" stroke-opacity="0.35" stroke-width="0.85" fill="none">
+    <path d="M 2,6 L 10,6 M 6,2 L 6,10"/>
+    <path d="M 1090,6 L 1098,6 M 1094,2 L 1094,10"/>
+    <path d="M 2,314 L 10,314 M 6,310 L 6,318"/>
+    <path d="M 1090,314 L 1098,314 M 1094,310 L 1094,318"/>
   </g>
 
   <!-- Folio Header -->

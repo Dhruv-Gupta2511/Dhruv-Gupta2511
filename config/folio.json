@@ -14,6 +14,13 @@
     "anim_stagger_ms": 140,
     "accent_mode": "gold-pulse"
   },
+  "depth": {
+    "iso_grid_opacity": 0.06,
+    "stack_layers": 3,
+    "sheen_duration_s": 7,
+    "ticks_opacity": 0.35,
+    "parallax_drift_s": 14
+  },
   "identity": {
     "name": "DHRUV GUPTA",
     "handle": "Dhruv-Gupta2511",

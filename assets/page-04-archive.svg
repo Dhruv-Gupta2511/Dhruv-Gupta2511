@@ -13,12 +13,42 @@
       <stop offset="75%" stop-color="#DFC48D" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#DFC48D" stop-opacity="0"/>
     </linearGradient>
+    <pattern id="isoGrid" width="56" height="32.33" patternUnits="userSpaceOnUse">
+      <path d="M 0 16.165 L 28 0 L 56 16.165 L 28 32.33 Z" fill="none" stroke="#DFC48D" stroke-width="0.6" stroke-opacity="0.06"/>
+      <line x1="28" y1="0" x2="28" y2="32.33" stroke="#DFC48D" stroke-width="0.4" stroke-opacity="0.039"/>
+    </pattern>
+    <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DFC48D" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#DFC48D" stop-opacity="0.045"/>
+      <stop offset="50%" stop-color="#EDE6D6" stop-opacity="0.095"/>
+      <stop offset="60%" stop-color="#DFC48D" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#DFC48D" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="p4-depth-clip">
+      <rect x="12" y="12" width="1076" height="316" rx="2"/>
+    </clipPath>
   </defs>
 
   <rect width="1100" height="340" fill="#0B0B0D"/>
 
+  <!-- Stacked Under-Page Borders -->
+  <rect x="21" y="21" width="1076" height="316" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.9"/>
+  <rect x="18" y="18" width="1076" height="316" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.13" stroke-width="0.9"/>
+  <rect x="15" y="15" width="1076" height="316" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
+
   <!-- Page Frame -->
-  <rect x="12" y="12" width="1076" height="316" fill="url(#p4-bg)" stroke="#DFC48D" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="12" y="12" width="1076" height="316" rx="2" fill="url(#p4-bg)" stroke="#DFC48D" stroke-opacity="0.28" stroke-width="1"/>
+  <g clip-path="url(#p4-depth-clip)">
+    <g>
+      <rect x="-56" y="-33" width="1212" height="406" fill="url(#isoGrid)"/>
+      <animateTransform attributeName="transform" type="translate" values="-28,-16;0,0;-28,-16" dur="14s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <polygon points="0,0 240,0 130,340 -110,340" fill="url(#goldSheen)">
+        <animateTransform attributeName="transform" type="translate" values="-360,0;1420,0" dur="7s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+  </g>
   <rect x="24" y="24" width="1052" height="292" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.8"/>
   <line x1="12" y1="12.5" x2="1088" y2="12.5" stroke="url(#p4-rim)" stroke-width="1.2"/>
 
@@ -28,6 +58,12 @@
     <path d="M 1064,12 L 1088,12 L 1088,36"/>
     <path d="M 12,304 L 12,328 L 36,328"/>
     <path d="M 1064,328 L 1088,328 L 1088,304"/>
+  </g>
+  <g stroke="#DFC48D" stroke-opacity="0.35" stroke-width="0.85" fill="none">
+    <path d="M 2,6 L 10,6 M 6,2 L 6,10"/>
+    <path d="M 1090,6 L 1098,6 M 1094,2 L 1094,10"/>
+    <path d="M 2,334 L 10,334 M 6,330 L 6,338"/>
+    <path d="M 1090,334 L 1098,334 M 1094,330 L 1094,338"/>
   </g>
 
   <!-- Folio Header -->
