@@ -1,26 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" width="1100" height="280" role="img" aria-label="Technical Arsenal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 288" width="1100" height="288" role="img" aria-label="Technical Arsenal">
   <defs>
     <linearGradient id="p2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#101014"/>
+      <stop offset="0%" stop-color="#111114"/>
       <stop offset="55%" stop-color="#0B0B0D"/>
       <stop offset="100%" stop-color="#08080A"/>
     </linearGradient>
-
     <linearGradient id="p2-gold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9E8653"/>
+      <stop offset="0%" stop-color="#9E8A63"/>
       <stop offset="65%" stop-color="#DFC48D"/>
-      <stop offset="100%" stop-color="#F6E9CB"/>
+      <stop offset="100%" stop-color="#EDE6D6"/>
     </linearGradient>
-
     <linearGradient id="p2-rim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#DFC48D" stop-opacity="0"/>
       <stop offset="25%" stop-color="#DFC48D" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#F5E9CE" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#EDE6D6" stop-opacity="0.65"/>
       <stop offset="75%" stop-color="#DFC48D" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#DFC48D" stop-opacity="0"/>
     </linearGradient>
     <pattern id="isoGrid" width="56" height="32.33" patternUnits="userSpaceOnUse">
-      <path d="M 0 16.165 L 28 0 L 56 16.165 L 28 32.33 Z" fill="none" stroke="#DFC48D" stroke-width="0.6" stroke-opacity="0.06"/>
+      <path d="M 0 16.165 L 28 0 L 56 16.165 L 28 32.33 Z" fill="none" stroke="#DFC48D" stroke-width="0.6" stroke-opacity="0.060"/>
       <line x1="28" y1="0" x2="28" y2="32.33" stroke="#DFC48D" stroke-width="0.4" stroke-opacity="0.039"/>
     </pattern>
     <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -31,177 +29,149 @@
       <stop offset="100%" stop-color="#DFC48D" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="p2-depth-clip">
-      <rect x="12" y="12" width="1076" height="256" rx="2"/>
+      <rect x="12" y="12" width="1076" height="264" rx="2"/>
     </clipPath>
   </defs>
 
-  <rect width="1100" height="280" fill="#0B0B0D"/>
+  <rect width="1100" height="288" fill="#0B0B0D"/>
 
-  <!-- Stacked Under-Page Borders -->
-  <rect x="21" y="21" width="1076" height="256" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.9"/>
-  <rect x="18" y="18" width="1076" height="256" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.13" stroke-width="0.9"/>
-  <rect x="15" y="15" width="1076" height="256" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
+  <rect x="21" y="21" width="1076" height="264" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.9"/>
+  <rect x="18" y="18" width="1076" height="264" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.13" stroke-width="0.9"/>
+  <rect x="15" y="15" width="1076" height="264" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
 
-  <!-- Page Frame -->
-  <rect x="12" y="12" width="1076" height="256" rx="2" fill="url(#p2-bg)" stroke="#DFC48D" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="12" y="12" width="1076" height="264" rx="2" fill="url(#p2-bg)" stroke="#DFC48D" stroke-opacity="0.28" stroke-width="1"/>
   <g clip-path="url(#p2-depth-clip)">
     <g>
-      <rect x="-56" y="-33" width="1212" height="346" fill="url(#isoGrid)"/>
+      <rect x="-56" y="-33" width="1212" height="354" fill="url(#isoGrid)"/>
       <animateTransform attributeName="transform" type="translate" values="-28,-16;0,0;-28,-16" dur="14s" repeatCount="indefinite"/>
     </g>
     <g>
-      <polygon points="0,0 240,0 130,280 -110,280" fill="url(#goldSheen)">
+      <polygon points="0,0 240,0 130,288 -110,288" fill="url(#goldSheen)">
         <animateTransform attributeName="transform" type="translate" values="-360,0;1420,0" dur="7s" repeatCount="indefinite"/>
       </polygon>
     </g>
   </g>
-  <rect x="24" y="24" width="1052" height="232" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.8"/>
+  <rect x="24" y="24" width="1052" height="240" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.8"/>
   <line x1="12" y1="12.5" x2="1088" y2="12.5" stroke="url(#p2-rim)" stroke-width="1.2"/>
 
-  <!-- Corner Hairlines -->
-  <g stroke="#DFC48D" stroke-opacity="0.7" stroke-width="1.4" fill="none">
+  <g stroke="#DFC48D" stroke-opacity="0.72" stroke-width="1.4" fill="none">
     <path d="M 12,36 L 12,12 L 36,12"/>
     <path d="M 1064,12 L 1088,12 L 1088,36"/>
-    <path d="M 12,244 L 12,268 L 36,268"/>
-    <path d="M 1064,268 L 1088,268 L 1088,244"/>
+    <path d="M 12,252 L 12,276 L 36,276"/>
+    <path d="M 1064,276 L 1088,276 L 1088,252"/>
   </g>
   <g stroke="#DFC48D" stroke-opacity="0.35" stroke-width="0.85" fill="none">
     <path d="M 2,6 L 10,6 M 6,2 L 6,10"/>
     <path d="M 1090,6 L 1098,6 M 1094,2 L 1094,10"/>
-    <path d="M 2,274 L 10,274 M 6,270 L 6,278"/>
-    <path d="M 1090,274 L 1098,274 M 1094,270 L 1094,278"/>
+    <path d="M 2,282 L 10,282 M 6,278 L 6,286"/>
+    <path d="M 1090,282 L 1098,282 M 1094,278 L 1094,286"/>
   </g>
 
-  <!-- Folio Header -->
-  <text x="58" y="54" fill="#9F8A5E" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.4">FOLIO 02 / 04  —  TECHNICAL ARSENAL</text>
-  <text x="1042" y="54" text-anchor="end" fill="#6F6552" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">10 CORE TECHNOLOGIES</text>
+  <text x="58" y="54" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="2.4">FOLIO 02 / 04  —  TECHNICAL ARSENAL</text>
+  <text x="1042" y="54" text-anchor="end" fill="#9E8A63" opacity="0.8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.6">10 CORE TECHNOLOGIES</text>
   <line x1="58" y1="68" x2="1042" y2="68" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
 
-  <!-- Center Vertical Hairline -->
-  <line x1="550" y1="88" x2="550" y2="236" stroke="#DFC48D" stroke-opacity="0.12" stroke-width="0.8"/>
+  <line x1="550" y1="88" x2="550" y2="244" stroke="#DFC48D" stroke-opacity="0.12" stroke-width="0.8"/>
 
-  <!-- LEFT COLUMN (5 Technologies) -->
-  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5">
-    <!-- 1. Java 17 -->
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
     <g transform="translate(58, 102)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="0s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.00s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">Java 17</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="262" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="0s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">Java 17</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="262.8" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.00s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 2. Spring Boot -->
     <g transform="translate(58, 134)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.3s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.14s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">Spring Boot</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="244" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.3s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">Spring Boot</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="245.3" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.14s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 3. SQL -->
     <g transform="translate(58, 166)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.6s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.28s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">SQL</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="248" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.6s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">SQL</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="248.2" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.28s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 4. C -->
     <g transform="translate(58, 198)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.9s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.42s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">C</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="222" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.9s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">C</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="221.9" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.42s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 5. TypeScript -->
     <g transform="translate(58, 230)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="1.2s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.56s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">TypeScript</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="238" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="1.2s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">TypeScript</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="239.4" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.56s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-  </g>
-
-  <!-- RIGHT COLUMN (5 Technologies) -->
-  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5">
-    <!-- 6. React -->
     <g transform="translate(586, 102)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="1.5s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.70s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">React</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="250" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="1.5s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">React</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="251.1" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.70s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 7. Vite -->
     <g transform="translate(586, 134)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="1.8s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.84s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">Vite</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="230" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="1.8s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">Vite</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="230.7" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.84s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 8. AWS -->
     <g transform="translate(586, 166)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="2.1s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="0.98s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">AWS</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="198" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="2.1s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">AWS</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="198.6" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="0.98s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 9. Render -->
     <g transform="translate(586, 198)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="2.4s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="1.12s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">Render</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="218" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="2.4s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">Render</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="219.0" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="1.12s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- 10. Vercel -->
     <g transform="translate(586, 230)">
       <circle cx="0" cy="-4" r="2.8" fill="#DFC48D">
-        <animate attributeName="opacity" values="0.35;1;0.35" begin="2.7s" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;1;0.35" begin="1.26s" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#ECEAE4" letter-spacing="0.5">Vercel</text>
-      <rect x="164" y="-7.5" width="292" height="6" fill="#18181D"/>
-      <rect x="164" y="-7.5" width="228" height="6" fill="url(#p2-gold)">
-        <animate attributeName="opacity" values="0.65;1;0.65" begin="2.7s" dur="3.2s" repeatCount="indefinite"/>
+      <text x="16" y="0" fill="#EDE6D6" letter-spacing="0.5">Vercel</text>
+      <rect x="164" y="-7.5" width="292" height="6" rx="2" fill="#18181D"/>
+      <rect x="164" y="-7.5" width="227.8" height="6" rx="2" fill="url(#p2-gold)">
+        <animate attributeName="opacity" values="0.65;1;0.65" begin="1.26s" dur="3.2s" repeatCount="indefinite"/>
       </rect>
     </g>
   </g>

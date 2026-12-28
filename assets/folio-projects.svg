@@ -17,7 +17,7 @@
       <stop offset="100%" stop-color="#DFC48D" stop-opacity="0"/>
     </linearGradient>
     <pattern id="isoGrid" width="56" height="32.33" patternUnits="userSpaceOnUse">
-      <path d="M 0 16.165 L 28 0 L 56 16.165 L 28 32.33 Z" fill="none" stroke="#DFC48D" stroke-width="0.6" stroke-opacity="0.06"/>
+      <path d="M 0 16.165 L 28 0 L 56 16.165 L 28 32.33 Z" fill="none" stroke="#DFC48D" stroke-width="0.6" stroke-opacity="0.060"/>
       <line x1="28" y1="0" x2="28" y2="32.33" stroke="#DFC48D" stroke-width="0.4" stroke-opacity="0.039"/>
     </pattern>
     <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -34,7 +34,6 @@
 
   <rect width="1100" height="490" fill="#0B0B0D"/>
 
-  <!-- Stacked Under-Page Borders -->
   <rect x="21" y="21" width="1076" height="466" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.9"/>
   <rect x="18" y="18" width="1076" height="466" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.13" stroke-width="0.9"/>
   <rect x="15" y="15" width="1076" height="466" rx="2" fill="none" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
@@ -72,7 +71,7 @@
   <line x1="58" y1="68" x2="1042" y2="68" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
 
   <g transform="translate(58.0, 92.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.00s" dur="2.8s" repeatCount="indefinite"/>
@@ -86,7 +85,7 @@
     <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">HTML · Systems UI</text>
   </g>
   <g transform="translate(392.0, 92.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.14s" dur="2.8s" repeatCount="indefinite"/>
@@ -97,10 +96,10 @@
     </circle>
     <text x="20" y="25" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5">02</text>
     <text x="20" y="57" fill="#EDE6D6" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="20.5" letter-spacing="0.4">AgriPulse</text>
-    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">Java 17 · Spring Boot &amp; React</text>
+    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">Java 17 · Real-time parametric…</text>
   </g>
   <g transform="translate(726.0, 92.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.28s" dur="2.8s" repeatCount="indefinite"/>
@@ -111,10 +110,10 @@
     </circle>
     <text x="20" y="25" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5">03</text>
     <text x="20" y="57" fill="#EDE6D6" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="20.5" letter-spacing="0.4">CINEVERSE</text>
-    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · TMDB movie discovery…</text>
+    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · CineVerse is a respon…</text>
   </g>
   <g transform="translate(58.0, 218.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.42s" dur="2.8s" repeatCount="indefinite"/>
@@ -125,10 +124,10 @@
     </circle>
     <text x="20" y="25" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5">04</text>
     <text x="20" y="57" fill="#EDE6D6" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="20.5" letter-spacing="0.4">ThinkBoard</text>
-    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · MERN stack learning</text>
+    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · Just a learning proje…</text>
   </g>
   <g transform="translate(392.0, 218.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.56s" dur="2.8s" repeatCount="indefinite"/>
@@ -139,10 +138,10 @@
     </circle>
     <text x="20" y="25" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5">05</text>
     <text x="20" y="57" fill="#EDE6D6" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="20.5" letter-spacing="0.4">EXPENSIFY</text>
-    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">TypeScript · Expense tracker · 2 forks</text>
+    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">TypeScript · Expense tracker</text>
   </g>
   <g transform="translate(726.0, 218.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.70s" dur="2.8s" repeatCount="indefinite"/>
@@ -153,10 +152,10 @@
     </circle>
     <text x="20" y="25" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5">06</text>
     <text x="20" y="57" fill="#EDE6D6" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="20.5" letter-spacing="0.4">SIH-Gucci</text>
-    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · Hackathon · 4 forks</text>
+    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · Hackathon project</text>
   </g>
   <g transform="translate(58.0, 344.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.84s" dur="2.8s" repeatCount="indefinite"/>
@@ -167,10 +166,10 @@
     </circle>
     <text x="20" y="25" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5">07</text>
     <text x="20" y="57" fill="#EDE6D6" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="20.5" letter-spacing="0.4">SmartAlloc</text>
-    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">HTML · Space allocation</text>
+    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">HTML · SmartAlloc is an inte…</text>
   </g>
   <g transform="translate(392.0, 344.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="0.98s" dur="2.8s" repeatCount="indefinite"/>
@@ -184,7 +183,7 @@
     <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">TypeScript · Chat template</text>
   </g>
   <g transform="translate(726.0, 344.0)">
-    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <rect width="316.0" height="108" rx="2" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.24" stroke-width="0.9"/>
     <line x1="0" y1="0" x2="52" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
     <circle cx="294.0" cy="22" r="3.4" fill="#DFC48D">
       <animate attributeName="opacity" values="0.25;1;0.25" begin="1.12s" dur="2.8s" repeatCount="indefinite"/>
@@ -195,6 +194,6 @@
     </circle>
     <text x="20" y="25" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.5">09</text>
     <text x="20" y="57" fill="#EDE6D6" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="20.5" letter-spacing="0.4">GITHUB-FINDER-</text>
-    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · Repo explorer</text>
+    <text x="20" y="85" fill="#9E8A63" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">JavaScript · GitHub Finder – A sle…</text>
   </g>
 </svg>
