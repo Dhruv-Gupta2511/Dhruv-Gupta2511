@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360" role="img" aria-label="Selected Projects">
+  <defs>
+    <linearGradient id="p3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101014"/>
+      <stop offset="55%" stop-color="#0B0B0D"/>
+      <stop offset="100%" stop-color="#08080A"/>
+    </linearGradient>
+
+    <linearGradient id="p3-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131317"/>
+      <stop offset="100%" stop-color="#0C0C0F"/>
+    </linearGradient>
+
+    <linearGradient id="p3-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DFC48D" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#DFC48D" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#F5E9CE" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#DFC48D" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#DFC48D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="360" fill="#0B0B0D"/>
+
+  <!-- Page Frame -->
+  <rect x="12" y="12" width="1076" height="336" fill="url(#p3-bg)" stroke="#DFC48D" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="24" y="24" width="1052" height="312" fill="none" stroke="#DFC48D" stroke-opacity="0.08" stroke-width="0.8"/>
+  <line x1="12" y1="12.5" x2="1088" y2="12.5" stroke="url(#p3-rim)" stroke-width="1.2"/>
+
+  <!-- Corner Hairlines -->
+  <g stroke="#DFC48D" stroke-opacity="0.7" stroke-width="1.4" fill="none">
+    <path d="M 12,36 L 12,12 L 36,12"/>
+    <path d="M 1064,12 L 1088,12 L 1088,36"/>
+    <path d="M 12,324 L 12,348 L 36,348"/>
+    <path d="M 1064,348 L 1088,348 L 1088,324"/>
+  </g>
+
+  <!-- Folio Header -->
+  <text x="58" y="54" fill="#9F8A5E" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.4">FOLIO 03 / 04  —  SELECTED PROJECTS</text>
+  <text x="1042" y="54" text-anchor="end" fill="#6F6552" font-family="'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.6">2 × 3 INDEX</text>
+  <line x1="58" y1="68" x2="1042" y2="68" stroke="#DFC48D" stroke-opacity="0.18" stroke-width="0.9"/>
+
+  <!-- ROW 1 -->
+
+  <!-- Card 1: Industry-OS-Og -->
+  <g transform="translate(58, 90)">
+    <rect width="312" height="106" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
+    <circle cx="290" cy="22" r="3.4" fill="#DFC48D">
+      <animate attributeName="opacity" values="0.25;1;0.25" begin="0s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="22" r="3.4" fill="none" stroke="#DFC48D" stroke-width="0.9">
+      <animate attributeName="r" values="3.4;9.5" begin="0s" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" begin="0s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="25" fill="#7D7057" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.5">01</text>
+    <text x="20" y="56" fill="#F4E5C1" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="0.4">Industry-OS-Og</text>
+    <text x="20" y="84" fill="#9E9B95" font-family="'Cascadia Code', Consolas, monospace" font-size="11">HTML  ·  Systems UI</text>
+  </g>
+
+  <!-- Card 2: AgriPulse -->
+  <g transform="translate(394, 90)">
+    <rect width="312" height="106" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
+    <circle cx="290" cy="22" r="3.4" fill="#DFC48D">
+      <animate attributeName="opacity" values="0.25;1;0.25" begin="0.45s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="22" r="3.4" fill="none" stroke="#DFC48D" stroke-width="0.9">
+      <animate attributeName="r" values="3.4;9.5" begin="0.45s" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" begin="0.45s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="25" fill="#7D7057" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.5">02</text>
+    <text x="20" y="56" fill="#F4E5C1" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="0.4">AgriPulse</text>
+    <text x="20" y="84" fill="#9E9B95" font-family="'Cascadia Code', Consolas, monospace" font-size="11">Java 17 · Spring Boot &amp; React</text>
+  </g>
+
+  <!-- Card 3: CINEVERSE -->
+  <g transform="translate(730, 90)">
+    <rect width="312" height="106" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
+    <circle cx="290" cy="22" r="3.4" fill="#DFC48D">
+      <animate attributeName="opacity" values="0.25;1;0.25" begin="0.9s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="22" r="3.4" fill="none" stroke="#DFC48D" stroke-width="0.9">
+      <animate attributeName="r" values="3.4;9.5" begin="0.9s" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" begin="0.9s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="25" fill="#7D7057" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.5">03</text>
+    <text x="20" y="56" fill="#F4E5C1" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="0.6">CINEVERSE</text>
+    <text x="20" y="84" fill="#9E9B95" font-family="'Cascadia Code', Consolas, monospace" font-size="11">JavaScript · TMDB Discovery</text>
+  </g>
+
+  <!-- ROW 2 -->
+
+  <!-- Card 4: ThinkBoard -->
+  <g transform="translate(58, 218)">
+    <rect width="312" height="106" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
+    <circle cx="290" cy="22" r="3.4" fill="#DFC48D">
+      <animate attributeName="opacity" values="0.25;1;0.25" begin="1.35s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="22" r="3.4" fill="none" stroke="#DFC48D" stroke-width="0.9">
+      <animate attributeName="r" values="3.4;9.5" begin="1.35s" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" begin="1.35s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="25" fill="#7D7057" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.5">04</text>
+    <text x="20" y="56" fill="#F4E5C1" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="0.4">ThinkBoard</text>
+    <text x="20" y="84" fill="#9E9B95" font-family="'Cascadia Code', Consolas, monospace" font-size="11">JavaScript · MERN Stack</text>
+  </g>
+
+  <!-- Card 5: EXPENSIFY -->
+  <g transform="translate(394, 218)">
+    <rect width="312" height="106" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
+    <circle cx="290" cy="22" r="3.4" fill="#DFC48D">
+      <animate attributeName="opacity" values="0.25;1;0.25" begin="1.8s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="22" r="3.4" fill="none" stroke="#DFC48D" stroke-width="0.9">
+      <animate attributeName="r" values="3.4;9.5" begin="1.8s" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" begin="1.8s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="25" fill="#7D7057" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.5">05</text>
+    <text x="20" y="56" fill="#F4E5C1" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="0.6">EXPENSIFY</text>
+    <text x="20" y="84" fill="#9E9B95" font-family="'Cascadia Code', Consolas, monospace" font-size="11">TypeScript · 2 forks</text>
+  </g>
+
+  <!-- Card 6: SIH-Gucci -->
+  <g transform="translate(730, 218)">
+    <rect width="312" height="106" fill="url(#p3-card)" stroke="#DFC48D" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#DFC48D" stroke-width="1.6"/>
+    <circle cx="290" cy="22" r="3.4" fill="#DFC48D">
+      <animate attributeName="opacity" values="0.25;1;0.25" begin="2.25s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="290" cy="22" r="3.4" fill="none" stroke="#DFC48D" stroke-width="0.9">
+      <animate attributeName="r" values="3.4;9.5" begin="2.25s" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" begin="2.25s" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="25" fill="#7D7057" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="1.5">06</text>
+    <text x="20" y="56" fill="#F4E5C1" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="0.4">SIH-Gucci</text>
+    <text x="20" y="84" fill="#9E9B95" font-family="'Cascadia Code', Consolas, monospace" font-size="11">JavaScript · 4 forks</text>
+  </g>
+</svg>
